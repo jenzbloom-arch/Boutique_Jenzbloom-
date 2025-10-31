@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification"content="QhtnI1eDwCG5jq7zft6BXqsZ3704ongZjovKARlRpyc" />
+  <title>Boutique JenzBloom 🌸</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fff6fa;
+      --text: #333;
+      --primary: #d63384;
+      --accent: #f8bbd0;
+      --card: #ffffff;
+      --shadow: rgba(0, 0, 0, 0.15);
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: var(--bg);
+      overflow-x: hidden;
+    }
+
+    header {
+      background: var(--primary);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 25px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 10px var(--shadow);
+      animation: fadeIn 1.5s ease;
+    }
+    header h1 { margin:0; font-size:1.6rem; letter-spacing:1px; }
+    nav a {
+      color:#fff; text-decoration:none; margin-left:15px; font-weight:600;
+      transition: transform 0.3s;
+    }
+    nav a:hover { transform: scale(1.1); text-decoration: underline; }
+
+    .hero {
+      text-align: center; padding:80px 20px 60px;
+      background: linear-gradient(180deg,#ffe4f2,#fff6fa);
+    }
+    .hero h2 { color: var(--primary); font-size:2.5rem; margin-bottom:15px; animation: float 3s ease-in-out infinite; }
+    .hero p { font-size:1.2rem; margin-bottom:20px; }
+    .hero button {
+      background: var(--primary); color:#fff; border:none; padding:15px 35px; border-radius:12px; font-weight:600; cursor:pointer;
+      box-shadow:0 5px 15px var(--shadow); transition:0.3s;
+    }
+    .hero button:hover { background:#b1256a; transform: scale(1.08); }
+
+    main { max-width:1100px; margin:0 auto; padding:20px; }
+
+    h3 { color: var(--primary); text-align:center; margin:50px 0 25px; font-size:2rem; }
+
+    /* CARRUSEL */
+    .carousel-container { position: relative; overflow: hidden; border-radius:15px; box-shadow:0 5px 15px var(--shadow); }
+    .carousel-track {
+      display:flex; transition: transform 0.5s ease;
+    }
+    .carousel-card {
+      min-width:100%; transition: transform 0.4s;
+      text-align:center; background:var(--card);
+      padding:15px; box-sizing:border-box;
+    }
+    .carousel-card img { width:100%; border-radius:12px; transition: transform 0.5s; }
+    .carousel-card img:hover { transform: scale(1.1); }
+    .carousel-card h4 { color: var(--primary); margin:10px 0 5px; }
+    .carousel-card p { font-size:0.95rem; }
+
+    .carousel-btn { position:absolute; top:50%; transform:translateY(-50%); background:var(--primary); border:none; color:#fff; font-size:1.5rem; padding:10px; border-radius:50%; cursor:pointer; box-shadow:0 5px 15px var(--shadow); transition:0.3s; }
+    .carousel-btn:hover { background:#b1256a; }
+    .prev { left:10px; }
+    .next { right:10px; }
+
+    .contacto { background:#ffe4f2; border-radius:15px; padding:30px; margin-top:50px; box-shadow:0 5px 15px var(--shadow); }
+    .contacto h4 { color: var(--primary); margin-bottom:10px; }
+    .contacto form { display:flex; flex-direction:column; gap:10px; margin-top:15px; }
+    .contacto input, .contacto textarea { padding:12px; border:1px solid #ccc; border-radius:8px; font-family:inherit; }
+    .contacto button { background: var(--primary); color:#fff; border:none; padding:12px; border-radius:8px; font-weight:600; cursor:pointer; transition:0.3s; }
+    .contacto button:hover { background:#b1256a; }
+
+    footer { text-align:center; background:var(--primary); color:#fff; padding:15px; margin-top:40px; letter-spacing:0.5px; }
+
+    @keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
+    @keyframes float { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌸 Boutique JenzBloom</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#galeria">Modelos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <h2>Boutique JenzBloom: Donde la elegancia florece 🌷</h2>
+  <p>Descubre vestidos únicos, elegantes y llenos de vida para brillar en cualquier ocasión.</p>
+  <button onclick="mostrarMensajePrincipal()">💖 Ver mensaje especial</button>
+</section>
+
+<main id="galeria">
+  <h3>✨ Colección JenzBloom ✨</h3>
+  <div class="carousel-container">
+    <div class="carousel-track">
+      <div class="carousel-card">
+        <img src="css.img/Vestido blanco.jpg" alt="Vestido Blanco de Gala">
+        <h4>Vestido Blanco de Gala</h4>
+        <p>elegante y sofisticado, con un corte ajustado que realza la figura, mangas largas y sutil brillo que aporta un toque de glamour perfecto para eventos de noche.</p>
+      </div>
+      <div class="carousel-card">
+        <img src="css.img/Vestido 2.jpg" alt="Vestido Blanco de Encanto">
+        <h4>Vestido Blanco de Encanto</h4>
+        <p>dulce y femenino, con volantes delicados, escote de hombros caídos y falda corta de capas. Fresco, ligero y romántico, ideal para tardes soleadas.</p>
+      </div>
+      <div class="carousel-card">
+        <img src="css.img/Vestido 3.jpg" alt="Vestido Lila Ruched">
+        <h4>Vestido Lila Ruched</h4>
+        <p>moderno y coqueto, con diseño fruncido que realza la silueta y tirantes finos para un toque delicado. Fresco, ligero y femenino, ideal para salidas casuales o tardes de verano.</p>
+      </div>
+      <div class="carousel-card">
+        <img src="css.img/Vestido4.jpg" alt="Conjunto Blanco Elegante">
+        <h4>Conjunto Blanco Elegante</h4>
+        <p>sofisticado y moderno, con chaqueta de corte estructurado y falda corta que realza la figura. Su diseño minimalista y delicado lo hace perfecto para ocasiones formales o salidas con estilo.</p>
+      </div>
+    </div>
+    <button class="carousel-btn prev" onclick="prevSlide()">&#10094;</button>
+    <button class="carousel-btn next" onclick="nextSlide()">&#10095;</button>
+  </div>
+
+  <section id="contacto" class="contacto">
+    <h3>📞 Contáctanos</h3>
+    <p><strong>Teléfono:</strong> +503 6057 9727 / +503 7530 1292 / +503 7240 3352</p>
+    <p><strong>Dirección:</strong> Enviamos tus sueños a todo el país! Nos encontramos en Calle Pasarela 05, Distrito Elegancia, y en nuestra web</p>
+    <p><strong>Correo:</strong> jenzbloom@gmail.com</p>
+
+    <h4>👩 Diseñadoras / Autoras</h4>
+    <ul>
+      <li>Astrid Chicas</li>
+      <li>Daniela Ibarra</li>
+      <li>Britanith Bonilla</li>
+    </ul>
+
+    <form>
+      <label>Tu nombre:</label>
+      <input type="text" placeholder="Escribe tu nombre" required>
+      <label>Tu mensaje:</label>
+      <textarea rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+<footer>
+  © 2025 · Boutique JenzBloom · Proyecto Educativo · “La moda florece contigo 🌸”
+</footer>
+
+<script>
+  function mostrarMensajePrincipal() {
+    alert("🌷 Bienvenida a Boutique JenzBloom: ¡Tu belleza florece en cada diseño! 💕");
+  }
+  function mensajeLindo() {
+    alert("💐 ¡Eres una flor única! Brilla siempre con tu propio estilo 🌟");
+  }
+
+  // CARRUSEL
+  const track = document.querySelector('.carousel-track');
+  const cards = document.querySelectorAll('.carousel-card');
+  let index = 0;
+
+  function nextSlide() {
+    index = (index + 1) % cards.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+  }
+
+  function prevSlide() {
+    index = (index - 1 + cards.length) % cards.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+  }
+</script>
+
+</body>
+</html>
